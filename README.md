@@ -1,5 +1,18 @@
 # Thaw
 
+**An ice-sliding puzzle in twelve rooms, with a solver that proves every level is solvable.**
+
+Slide-until-you-hit puzzles are easy to make and easy to make unsolvable. Every room here ships with a solver proof, so a level cannot ship broken.
+
+[**Live demo**](https://fishraposo.github.io/thaw/)
+
+## What you get
+
+- Twelve hand-built rooms across two packs
+- Breadth-first solver proving each level has a solution
+- HTML5 canvas, no dependencies
+
+---
 An ice-sliding puzzle game in seventeen rooms across two packs, with a solver that proves every one of them.
 
 ![Thaw gameplay: the player slides across ice, kicks a crate into the water to make a bridge, and reaches the hut](media/demo.gif)
